@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dịch vụ sửa chữa và bảo trì máy tính</title>
+
+<style>
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+}
+
+header {
+    background: #a4132b;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px solid #f2d9a0;
+     justify-content:center;
+    gap:8px;
+}
+
+nav {
+    background: #8b1025;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+.noi-dung {
+    width: 85%;
+    margin: 20px auto;
+    padding: 30px;
+    background: white;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+.hinh-anh-nen {
+    width: 100%;
+    height: 350px;
+    background-color: #34495e;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://picsum.photos/1200/400?grayscale');
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border: 3px solid black;
+}
+
+table, th, td {
+    border: 1px solid black;
+    padding: 15px;
+}
+th {
+    background-color: #003366;
+    color: white;
+    font-weight: bold; 
+    font-size: 150%;
+}
+
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+.values{
+    display:flex;
+    gap:20px;
+    margin-top:30px;
+}
+
+.value-box{
+    flex:1;
+    padding:20px;
+    border-radius:10px;
+    color:white;
+    font-weight:bold;
+}
+
+.v1{
+    background:linear-gradient(90deg,#7b2ff7,#f107a3);
+}
+
+.v2{
+    background:linear-gradient(90deg,#6a11cb,#2575fc);
+}
+
+.v3{
+    background:linear-gradient(90deg,#11998e,#38ef7d);
+}
+
+.stats{
+    display:flex;
+    gap:20px;
+    margin-top:25px;
+}
+
+input[type="radio"]{
+margin-right:5px;
+margin-left:10px;
+}
+.contact-section{
+    width: 60%;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.contact-box{
+    background: #f5f5f5;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    margin-top: 20px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label{
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, select{
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button{
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    background: #555;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover{
+    background: #333;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="logo-removebg-preview.png" alt="Logo" style="height: 150px; margin-right: 20px;">  
+<h1>Dịch vụ sửa chữa và bảo trì máy tính RaMas</h1>
+</header>
+
+<nav>
+<a href="index.html">Trang chủ</a>
+<a href="Dichvu.html">Dịch vụ</a>
+<a href="tuyendung.html">Tuyển dụng</a>
+<a href="lien_he.html">Liên hệ</a>
+</nav>
+<div>
+    <section class="contact-section">
+    <h2>Liên hệ với chúng tôi</h2>
+    <p>
+        Nếu bạn cần tư vấn dịch vụ hoặc muốn ứng tuyển vào đội ngũ của chúng tôi,
+        vui lòng điền thông tin vào biểu mẫu bên dưới. Chúng tôi sẽ phản hồi
+        trong thời gian sớm nhất.
+    </p>
+
+    <div class="contact-box">
+        <h2>Form liên hệ</h2>
+        <form>
+            
+            <label>Họ và tên</label>
+            <input type="text" placeholder="Nhập họ và tên của bạn" required>
+
+            <label>Số điện thoại</label>
+            <input type="tel" placeholder="Nhập số điện thoại" required>
+            <label>Giới tính</label>
+
+            <label>
+            <input type="radio" name="gender" value="Nam" required> Nam
+            </label>
+
+            <label>
+            <input type="radio" name="gender" value="Nữ"> Nữ
+            </label>
+            <label>Email</label>
+            <input type="email" placeholder="Nhập email của bạn">
+
+            <label>Mục đích liên hệ</label>
+            <select required>
+                <option value="">-- Chọn mục đích --</option>
+                <option>Đăng ký dịch vụ</option>
+                <option>Ứng tuyển</option>
+            </select>
+
+            <button type="submit">Gửi thông tin</button>
+
+        </form>
+    </div>
+   <div class="contact-info">
+
+<h3>Thông tin liên hệ</h3>
+
+<p><strong>Hotline:</strong> 1800 3667</p>
+<p><strong>Email:</strong> nguyenthaivinhcm2008@gmail.com</p>
+<p><strong>Địa chỉ:</strong> Số 41, Phan Đình Phùng, Phường 2, Thành phố Cà Mau, Tỉnh Cà Mau</p>
+
+<div class="map-box">
+<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1221.8749539782837!2d105.1447867!3d9.1797389!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31a1499eeda2ebb5%3A0x71cebf1dc17a3520!2zVHLGsOG7nW5nIFRIUFQgQ8OgIE1hdQ!5e1!3m2!1svi!2s!4v1772725527165!5m2!1svi!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+</div>
+</section>
+</div>
+<footer>
+<p>&copy; 2025 Dự án Học tập - Dịch vụ sửa chữa và bảo trì máy tính</p>
+</footer>
+
+</body>
+</html>
